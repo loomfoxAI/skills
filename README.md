@@ -4,8 +4,8 @@ Two agent skills that teach AI coding agents to work inside [Loomfox](https://gi
 
 | Skill | What it teaches |
 |---|---|
-| [`loomfox-cli`](skills/loomfox-cli/SKILL.md) | The `loomfox` command: companies, projects, workers and tasks, hiring, approvals, channels, reviewing a task's diff and merging it. |
-| [`loomfox-orchestration`](skills/loomfox-orchestration/SKILL.md) | Splitting work across Loomfox workers and getting results back: dispatch, `--deps`, and coordinating by mail (`send`, `ask`, `reply`, `done`) instead of polling. |
+| [`loomfox-cli`](skills/loomfox-cli/SKILL.md) | The `loomfox` command: companies, projects, bots and tasks, hiring, approvals, channels, reviewing a task's diff and merging it. |
+| [`loomfox-orchestration`](skills/loomfox-orchestration/SKILL.md) | Splitting work across Loomfox bots and getting results back: dispatch, `--deps`, and coordinating by mail (`send`, `ask`, `reply`, `done`) instead of polling. |
 
 They follow the [skills.sh](https://skills.sh) format, so they work with Claude Code, Codex, Cursor and the other agents the skills CLI supports.
 
